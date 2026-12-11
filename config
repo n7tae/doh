@@ -1262,7 +1262,7 @@ do
 		if [[ -v TalkerAlias ]]; then echo Y; else echo N; fi
 	elif [[ "${cfgfile[DMR Network,Name]}" == HB_US_Quadnet_* ]]; then
 		echo
-		echo "     DMR+ IPSC3 Options:"
+		echo "     DMR+ Rysen Options:"
 		echo "         Password:  $PASS"
 	fi
 	echo
